@@ -1,0 +1,6 @@
+k3s/*
+k8s-infrastructure/metallb.yaml
+k8s-infrastructure/ingress-nginx.yaml
+k8s-infrastructure/*.tar
+helm/*
+testapp/testapp.tar
